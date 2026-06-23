@@ -1,0 +1,973 @@
+{
+  "generated_at": "2026-06-24T00:57:17.058024",
+  "total_conversations": 25,
+  "results": [
+    {
+      "conversation_id": "conv_01",
+      "basic_info": {
+        "channel": "在线",
+        "agent": "小王",
+        "turn_count": 5,
+        "user_turn_count": 3,
+        "agent_turn_count": 2
+      },
+      "issues": [
+        {
+          "summary": "商品功能故障 — 我三天前买的蓝牙耳机，今天发现左耳没声音，能退款吗？",
+          "category": "商品质量",
+          "subcategory": "功能故障",
+          "is_resolved": true,
+          "resolution_detail": "查到了，您这单在7天质保期内，我现在帮您发起退款申请，预计1-3个工作日到账。退回原支付方式可以吗？",
+          "compensation": null
+        },
+        {
+          "summary": "申请退款 — 我三天前买的蓝牙耳机，今天发现左耳没声音，能退款吗？",
+          "category": "售后服务",
+          "subcategory": "退款处理",
+          "is_resolved": true,
+          "resolution_detail": "查到了，您这单在7天质保期内，我现在帮您发起退款申请，预计1-3个工作日到账。退回原支付方式可以吗？",
+          "compensation": null
+        }
+      ],
+      "customer_sentiment": {
+        "overall": "positive",
+        "end_sentiment": "positive",
+        "has_complaint": false,
+        "is_urgent": false
+      },
+      "service_process": {
+        "is_transferred": false,
+        "is_incomplete": false,
+        "is_multi_issue": true,
+        "agent_proactivity": "high"
+      },
+      "tags": [
+        "质量问题",
+        "退款",
+        "换货",
+        "退货",
+        "多问题"
+      ]
+    },
+    {
+      "conversation_id": "conv_02",
+      "basic_info": {
+        "channel": "在线",
+        "agent": "小李",
+        "turn_count": 5,
+        "user_turn_count": 3,
+        "agent_turn_count": 2
+      },
+      "issues": [
+        {
+          "summary": "快递显示签收但未收到 — 快递显示已签收但我没收到啊",
+          "category": "物流配送",
+          "subcategory": "未收到货",
+          "is_resolved": null,
+          "resolution_detail": "那请您稍等，我帮您联系快递公司核实派送情况，会在24小时内给您回复。",
+          "compensation": null
+        }
+      ],
+      "customer_sentiment": {
+        "overall": "neutral",
+        "end_sentiment": "neutral",
+        "has_complaint": false,
+        "is_urgent": false
+      },
+      "service_process": {
+        "is_transferred": false,
+        "is_incomplete": false,
+        "is_multi_issue": true,
+        "agent_proactivity": "medium"
+      },
+      "tags": [
+        "物流问题",
+        "物流配送",
+        "多问题"
+      ]
+    },
+    {
+      "conversation_id": "conv_03",
+      "basic_info": {
+        "channel": "在线",
+        "agent": "小王",
+        "turn_count": 4,
+        "user_turn_count": 2,
+        "agent_turn_count": 2
+      },
+      "issues": [
+        {
+          "summary": "优惠券使用问题 — 为什么我的50元优惠券用不了",
+          "category": "优惠活动",
+          "subcategory": "优惠券使用",
+          "is_resolved": null,
+          "resolution_detail": "是的，选购12元以上的服装类商品就可以使用了。",
+          "compensation": "您好，这张50元优惠券使用条件是满200元可用，且仅限服装类商品。您购物车总金额188元，还差12元。"
+        }
+      ],
+      "customer_sentiment": {
+        "overall": "neutral",
+        "end_sentiment": "positive",
+        "has_complaint": false,
+        "is_urgent": false
+      },
+      "service_process": {
+        "is_transferred": false,
+        "is_incomplete": false,
+        "is_multi_issue": false,
+        "agent_proactivity": "medium"
+      },
+      "tags": [
+        "优惠券"
+      ]
+    },
+    {
+      "conversation_id": "conv_04",
+      "basic_info": {
+        "channel": "电话",
+        "agent": "小张",
+        "turn_count": 6,
+        "user_turn_count": 3,
+        "agent_turn_count": 3
+      },
+      "issues": [
+        {
+          "summary": "账号异地登录提醒 — 我收到短信说账号异地登录了，是真的吗？我好害怕",
+          "category": "账户安全",
+          "subcategory": "异地登录",
+          "is_resolved": true,
+          "resolution_detail": "查到了，确实有一次异地登录记录，IP显示在广州。建议您立即修改密码并开启二次验证。",
+          "compensation": null
+        }
+      ],
+      "customer_sentiment": {
+        "overall": "positive",
+        "end_sentiment": "positive",
+        "has_complaint": false,
+        "is_urgent": true
+      },
+      "service_process": {
+        "is_transferred": false,
+        "is_incomplete": false,
+        "is_multi_issue": true,
+        "agent_proactivity": "high"
+      },
+      "tags": [
+        "账号安全",
+        "催单",
+        "多问题"
+      ]
+    },
+    {
+      "conversation_id": "conv_05",
+      "basic_info": {
+        "channel": "在线",
+        "agent": "小李",
+        "turn_count": 5,
+        "user_turn_count": 3,
+        "agent_turn_count": 2
+      },
+      "issues": [
+        {
+          "summary": "收到商品破损 — 你们什么破服务！！等了20分钟都没人理我！！我要投诉！！！",
+          "category": "商品质量",
+          "subcategory": "外观破损",
+          "is_resolved": true,
+          "resolution_detail": "这确实是我们的问题，我这边直接帮您申请免费补发一个新的，同时赠送您一张20元优惠券作为补偿，您看可以吗？",
+          "compensation": "费补发一个新的，同时赠送您一张20元优惠券作为补偿，您看可以吗？"
+        }
+      ],
+      "customer_sentiment": {
+        "overall": "very_negative",
+        "end_sentiment": "positive",
+        "has_complaint": true,
+        "is_urgent": true
+      },
+      "service_process": {
+        "is_transferred": false,
+        "is_incomplete": false,
+        "is_multi_issue": true,
+        "agent_proactivity": "high"
+      },
+      "tags": [
+        "质量问题",
+        "退货",
+        "补发",
+        "投诉",
+        "催单",
+        "多问题",
+        "安抚用户"
+      ]
+    },
+    {
+      "conversation_id": "conv_06",
+      "basic_info": {
+        "channel": "在线",
+        "agent": "小王",
+        "turn_count": 4,
+        "user_turn_count": 2,
+        "agent_turn_count": 2
+      },
+      "issues": [
+        {
+          "summary": "换货/退货处理 — 我想问一下这个退货的事情，对了我那个快递到了没",
+          "category": "售后服务",
+          "subcategory": "退货换货",
+          "is_resolved": null,
+          "resolution_detail": "DD20240301-5523 的退货申请已审核通过，请您按照退货地址寄回商品。DD20240305-8812 目前显示在配送中，预计今天下午送达。",
+          "compensation": null
+        },
+        {
+          "summary": "物流问题 — 我想问一下这个退货的事情，对了我那个快递到了没",
+          "category": "物流配送",
+          "subcategory": "其他物流问题",
+          "is_resolved": null,
+          "resolution_detail": "DD20240301-5523 的退货申请已审核通过，请您按照退货地址寄回商品。DD20240305-8812 目前显示在配送中，预计今天下午送达。",
+          "compensation": null
+        }
+      ],
+      "customer_sentiment": {
+        "overall": "neutral",
+        "end_sentiment": "neutral",
+        "has_complaint": false,
+        "is_urgent": false
+      },
+      "service_process": {
+        "is_transferred": false,
+        "is_incomplete": false,
+        "is_multi_issue": true,
+        "agent_proactivity": "high"
+      },
+      "tags": [
+        "退货",
+        "物流问题",
+        "物流配送",
+        "多问题"
+      ]
+    },
+    {
+      "conversation_id": "conv_07",
+      "basic_info": {
+        "channel": "在线",
+        "agent": "小张",
+        "turn_count": 4,
+        "user_turn_count": 2,
+        "agent_turn_count": 2
+      },
+      "issues": [
+        {
+          "summary": "产品咨询 — 我要退的这个订单里有两个东西，我只想退其中一个行不行",
+          "category": "产品咨询",
+          "subcategory": "其他产品咨询",
+          "is_resolved": true,
+          "resolution_detail": "好的，已为您发起蓝色杯子的退货申请，碗不受影响。退货后杯子的款项会在1-3个工作日退回。",
+          "compensation": null
+        }
+      ],
+      "customer_sentiment": {
+        "overall": "neutral",
+        "end_sentiment": "neutral",
+        "has_complaint": false,
+        "is_urgent": false
+      },
+      "service_process": {
+        "is_transferred": false,
+        "is_incomplete": false,
+        "is_multi_issue": false,
+        "agent_proactivity": "high"
+      },
+      "tags": [
+        "咨询"
+      ]
+    },
+    {
+      "conversation_id": "conv_08",
+      "basic_info": {
+        "channel": "在线",
+        "agent": "小李",
+        "turn_count": 3,
+        "user_turn_count": 2,
+        "agent_turn_count": 1
+      },
+      "issues": [
+        {
+          "summary": "产品使用咨询 — 这个充电宝能带上飞机吗",
+          "category": "产品咨询",
+          "subcategory": "使用咨询",
+          "is_resolved": true,
+          "resolution_detail": "这款充电宝额定容量是20000mAh（约74Wh），根据民航局规定，额定能量不超过100Wh的充电宝可以随身携带上飞机（不能托运）。所以这款是可以带上飞机的。",
+          "compensation": null
+        }
+      ],
+      "customer_sentiment": {
+        "overall": "positive",
+        "end_sentiment": "positive",
+        "has_complaint": false,
+        "is_urgent": false
+      },
+      "service_process": {
+        "is_transferred": false,
+        "is_incomplete": false,
+        "is_multi_issue": false,
+        "agent_proactivity": "low"
+      },
+      "tags": [
+        "咨询"
+      ]
+    },
+    {
+      "conversation_id": "conv_09",
+      "basic_info": {
+        "channel": "电话",
+        "agent": "小王",
+        "turn_count": 6,
+        "user_turn_count": 3,
+        "agent_turn_count": 3
+      },
+      "issues": [
+        {
+          "summary": "收到商品破损 — 你们那个什么智能客服简直是智障！问了三遍都答非所问！浪费我时间！",
+          "category": "商品质量",
+          "subcategory": "外观破损",
+          "is_resolved": null,
+          "resolution_detail": "质量问题退货运费由我们承担，您寄回后运费会原路退回。我发您一个退货地址和运费垫付说明。",
+          "compensation": null
+        },
+        {
+          "summary": "申请退款 — 你们那个什么智能客服简直是智障！问了三遍都答非所问！浪费我时间！",
+          "category": "售后服务",
+          "subcategory": "退款处理",
+          "is_resolved": null,
+          "resolution_detail": "质量问题退货运费由我们承担，您寄回后运费会原路退回。我发您一个退货地址和运费垫付说明。",
+          "compensation": null
+        }
+      ],
+      "customer_sentiment": {
+        "overall": "very_negative",
+        "end_sentiment": "neutral",
+        "has_complaint": true,
+        "is_urgent": false
+      },
+      "service_process": {
+        "is_transferred": false,
+        "is_incomplete": false,
+        "is_multi_issue": true,
+        "agent_proactivity": "high"
+      },
+      "tags": [
+        "质量问题",
+        "退货",
+        "退款",
+        "运费纠纷",
+        "投诉",
+        "多问题",
+        "安抚用户"
+      ]
+    },
+    {
+      "conversation_id": "conv_10",
+      "basic_info": {
+        "channel": "在线",
+        "agent": "小张",
+        "turn_count": 4,
+        "user_turn_count": 2,
+        "agent_turn_count": 2
+      },
+      "issues": [
+        {
+          "summary": "用户未提出具体问题",
+          "category": "其他",
+          "subcategory": "无明确诉求",
+          "is_resolved": false,
+          "resolution_detail": "客服等待用户提问，用户未提出具体需求",
+          "compensation": null
+        }
+      ],
+      "customer_sentiment": {
+        "overall": "neutral",
+        "end_sentiment": "neutral",
+        "has_complaint": false,
+        "is_urgent": false
+      },
+      "service_process": {
+        "is_transferred": false,
+        "is_incomplete": true,
+        "is_multi_issue": false,
+        "agent_proactivity": "medium"
+      },
+      "tags": [
+        "未完成"
+      ]
+    },
+    {
+      "conversation_id": "conv_11",
+      "basic_info": {
+        "channel": "在线",
+        "agent": "小李",
+        "turn_count": 6,
+        "user_turn_count": 3,
+        "agent_turn_count": 3
+      },
+      "issues": [
+        {
+          "summary": "申请退款 — 我那个退款怎么还没到啊 都等了五天了",
+          "category": "售后服务",
+          "subcategory": "退款处理",
+          "is_resolved": true,
+          "resolution_detail": "查到了，您的退款已于3月5日处理，但银行处理中，预计1-2个工作日到账。如果超过还没收到请再联系我们。",
+          "compensation": null
+        }
+      ],
+      "customer_sentiment": {
+        "overall": "positive",
+        "end_sentiment": "positive",
+        "has_complaint": false,
+        "is_urgent": false
+      },
+      "service_process": {
+        "is_transferred": false,
+        "is_incomplete": false,
+        "is_multi_issue": false,
+        "agent_proactivity": "high"
+      },
+      "tags": [
+        "退款",
+        "退货"
+      ]
+    },
+    {
+      "conversation_id": "conv_12",
+      "basic_info": {
+        "channel": "在线",
+        "agent": "小王",
+        "turn_count": 5,
+        "user_turn_count": 3,
+        "agent_turn_count": 2
+      },
+      "issues": [
+        {
+          "summary": "商品咨询/推荐请求 — 能不能帮我看看这款手机和那款手机哪个好",
+          "category": "产品咨询",
+          "subcategory": "商品推荐",
+          "is_resolved": null,
+          "resolution_detail": "首页推荐目前有三款手机，您方便告诉我具体的型号吗？或者截个图给我看看。",
+          "compensation": null
+        }
+      ],
+      "customer_sentiment": {
+        "overall": "neutral",
+        "end_sentiment": "negative",
+        "has_complaint": false,
+        "is_urgent": false
+      },
+      "service_process": {
+        "is_transferred": false,
+        "is_incomplete": true,
+        "is_multi_issue": false,
+        "agent_proactivity": "low"
+      },
+      "tags": [
+        "咨询",
+        "未完成"
+      ]
+    },
+    {
+      "conversation_id": "conv_13",
+      "basic_info": {
+        "channel": "电话",
+        "agent": "小张",
+        "turn_count": 8,
+        "user_turn_count": 4,
+        "agent_turn_count": 4
+      },
+      "issues": [
+        {
+          "summary": "商品功能故障 — 我买了个扫地机器人 用了两周就不工作了 你们是不是卖假货",
+          "category": "商品质量",
+          "subcategory": "功能故障",
+          "is_resolved": null,
+          "resolution_detail": "退货地址已通过短信发给您了，请查收。",
+          "compensation": null
+        }
+      ],
+      "customer_sentiment": {
+        "overall": "negative",
+        "end_sentiment": "positive",
+        "has_complaint": false,
+        "is_urgent": false
+      },
+      "service_process": {
+        "is_transferred": false,
+        "is_incomplete": false,
+        "is_multi_issue": true,
+        "agent_proactivity": "high"
+      },
+      "tags": [
+        "质量问题",
+        "退款",
+        "退货",
+        "多问题",
+        "安抚用户"
+      ]
+    },
+    {
+      "conversation_id": "conv_14",
+      "basic_info": {
+        "channel": "在线",
+        "agent": "小李",
+        "turn_count": 6,
+        "user_turn_count": 3,
+        "agent_turn_count": 3
+      },
+      "issues": [
+        {
+          "summary": "要求改配送地址 — 快递能改派送地址吗 我搬家了",
+          "category": "物流配送",
+          "subcategory": "地址修改",
+          "is_resolved": true,
+          "resolution_detail": "好的，改址申请已提交。改址可能会导致配送延迟1-2天，请您注意查收。",
+          "compensation": null
+        }
+      ],
+      "customer_sentiment": {
+        "overall": "neutral",
+        "end_sentiment": "neutral",
+        "has_complaint": false,
+        "is_urgent": false
+      },
+      "service_process": {
+        "is_transferred": false,
+        "is_incomplete": false,
+        "is_multi_issue": false,
+        "agent_proactivity": "high"
+      },
+      "tags": [
+        "物流问题",
+        "物流改址"
+      ]
+    },
+    {
+      "conversation_id": "conv_15",
+      "basic_info": {
+        "channel": "在线",
+        "agent": "小王",
+        "turn_count": 6,
+        "user_turn_count": 3,
+        "agent_turn_count": 3
+      },
+      "issues": [
+        {
+          "summary": "流程优化反馈 — 你们这个退货流程也太复杂了吧 搞半天都不知道怎么操作 能不能简化一下",
+          "category": "建议反馈",
+          "subcategory": "流程反馈",
+          "is_resolved": true,
+          "resolution_detail": "好的，退货申请已提交成功。审核通过后您会收到退货地址的短信通知。",
+          "compensation": null
+        },
+        {
+          "summary": "换货/退货处理 — 你们这个退货流程也太复杂了吧 搞半天都不知道怎么操作 能不能简化一下",
+          "category": "售后服务",
+          "subcategory": "退货换货",
+          "is_resolved": true,
+          "resolution_detail": "好的，退货申请已提交成功。审核通过后您会收到退货地址的短信通知。",
+          "compensation": null
+        }
+      ],
+      "customer_sentiment": {
+        "overall": "negative",
+        "end_sentiment": "neutral",
+        "has_complaint": false,
+        "is_urgent": true
+      },
+      "service_process": {
+        "is_transferred": false,
+        "is_incomplete": false,
+        "is_multi_issue": true,
+        "agent_proactivity": "high"
+      },
+      "tags": [
+        "建议",
+        "退货",
+        "催单",
+        "多问题",
+        "安抚用户"
+      ]
+    },
+    {
+      "conversation_id": "conv_16",
+      "basic_info": {
+        "channel": "在线",
+        "agent": "小张",
+        "turn_count": 4,
+        "user_turn_count": 2,
+        "agent_turn_count": 2
+      },
+      "issues": [
+        {
+          "summary": "申请退款 — 我这个问题你说了半天也没解决 给我转人工客服",
+          "category": "售后服务",
+          "subcategory": "退款处理",
+          "is_resolved": true,
+          "resolution_detail": "已为您转接人工客服小李，她会继续帮您处理。",
+          "compensation": null
+        }
+      ],
+      "customer_sentiment": {
+        "overall": "negative",
+        "end_sentiment": "neutral",
+        "has_complaint": false,
+        "is_urgent": true
+      },
+      "service_process": {
+        "is_transferred": true,
+        "is_incomplete": false,
+        "is_multi_issue": false,
+        "agent_proactivity": "high"
+      },
+      "tags": [
+        "退款",
+        "退货",
+        "催单",
+        "转人工",
+        "安抚用户"
+      ]
+    },
+    {
+      "conversation_id": "conv_17",
+      "basic_info": {
+        "channel": "电话",
+        "agent": "小李",
+        "turn_count": 6,
+        "user_turn_count": 3,
+        "agent_turn_count": 3
+      },
+      "issues": [
+        {
+          "summary": "产品咨询 — 我要买的那个包你们啥时候补货啊 等了好久了",
+          "category": "产品咨询",
+          "subcategory": "其他产品咨询",
+          "is_resolved": null,
+          "resolution_detail": "好的，到货后第一时间短信通知您。您也可以先加到购物车，到货会自动提醒。",
+          "compensation": null
+        }
+      ],
+      "customer_sentiment": {
+        "overall": "neutral",
+        "end_sentiment": "positive",
+        "has_complaint": false,
+        "is_urgent": true
+      },
+      "service_process": {
+        "is_transferred": false,
+        "is_incomplete": false,
+        "is_multi_issue": false,
+        "agent_proactivity": "medium"
+      },
+      "tags": [
+        "咨询",
+        "催单"
+      ]
+    },
+    {
+      "conversation_id": "conv_18",
+      "basic_info": {
+        "channel": "在线",
+        "agent": "小王",
+        "turn_count": 7,
+        "user_turn_count": 4,
+        "agent_turn_count": 3
+      },
+      "issues": [
+        {
+          "summary": "换货/退货处理 — 我买了两件衣服 一件大了 一件小了 想换尺码",
+          "category": "售后服务",
+          "subcategory": "退货换货",
+          "is_resolved": null,
+          "resolution_detail": "尺码换货运费由您承担哦，因为我们发的尺码和您下单时选的是一致的。",
+          "compensation": null
+        }
+      ],
+      "customer_sentiment": {
+        "overall": "neutral",
+        "end_sentiment": "neutral",
+        "has_complaint": false,
+        "is_urgent": false
+      },
+      "service_process": {
+        "is_transferred": false,
+        "is_incomplete": false,
+        "is_multi_issue": false,
+        "agent_proactivity": "medium"
+      },
+      "tags": [
+        "运费纠纷",
+        "换货"
+      ]
+    },
+    {
+      "conversation_id": "conv_19",
+      "basic_info": {
+        "channel": "在线",
+        "agent": "小张",
+        "turn_count": 5,
+        "user_turn_count": 3,
+        "agent_turn_count": 2
+      },
+      "issues": [
+        {
+          "summary": "申请退款 — 我刚下单还没发货 能取消吗",
+          "category": "售后服务",
+          "subcategory": "退款处理",
+          "is_resolved": true,
+          "resolution_detail": "已帮您取消，款项会在1-3个工作日退回原支付方式。",
+          "compensation": null
+        }
+      ],
+      "customer_sentiment": {
+        "overall": "positive",
+        "end_sentiment": "positive",
+        "has_complaint": false,
+        "is_urgent": false
+      },
+      "service_process": {
+        "is_transferred": false,
+        "is_incomplete": false,
+        "is_multi_issue": false,
+        "agent_proactivity": "medium"
+      },
+      "tags": [
+        "取消订单",
+        "退货"
+      ]
+    },
+    {
+      "conversation_id": "conv_20",
+      "basic_info": {
+        "channel": "电话",
+        "agent": "小李",
+        "turn_count": 6,
+        "user_turn_count": 3,
+        "agent_turn_count": 3
+      },
+      "issues": [
+        {
+          "summary": "收到商品破损 — 我上次买的东西收到是坏的 跟你们说了半天最后给退了 但是这次的又是坏的 你们品控是不是有问题",
+          "category": "商品质量",
+          "subcategory": "外观破损",
+          "is_resolved": true,
+          "resolution_detail": "好的，退款申请已发起。退货运费我们承担，退货地址马上短信发您。",
+          "compensation": "申请一张50元无门槛优惠券，下次购物可以使用。另外我会记录您的问题，品控那边会跟进处理。"
+        }
+      ],
+      "customer_sentiment": {
+        "overall": "very_negative",
+        "end_sentiment": "positive",
+        "has_complaint": false,
+        "is_urgent": true
+      },
+      "service_process": {
+        "is_transferred": false,
+        "is_incomplete": false,
+        "is_multi_issue": true,
+        "agent_proactivity": "high"
+      },
+      "tags": [
+        "质量问题",
+        "退货",
+        "退款",
+        "催单",
+        "多问题",
+        "安抚用户"
+      ]
+    },
+    {
+      "conversation_id": "conv_21",
+      "basic_info": {
+        "channel": "在线",
+        "agent": "小王",
+        "turn_count": 6,
+        "user_turn_count": 3,
+        "agent_turn_count": 3
+      },
+      "issues": [
+        {
+          "summary": "商品咨询/推荐请求 — 这个面膜的成分表能发给我看看吗 我皮肤比较敏感",
+          "category": "产品咨询",
+          "subcategory": "商品推荐",
+          "is_resolved": null,
+          "resolution_detail": "这款烟酰胺浓度约2%，属于低浓度配方。不过如果您确定对烟酰胺过敏，建议您先小面积试用，或选择我们另一款不含烟酰胺的面膜，我推荐给您？",
+          "compensation": null
+        }
+      ],
+      "customer_sentiment": {
+        "overall": "neutral",
+        "end_sentiment": "neutral",
+        "has_complaint": false,
+        "is_urgent": false
+      },
+      "service_process": {
+        "is_transferred": false,
+        "is_incomplete": false,
+        "is_multi_issue": true,
+        "agent_proactivity": "high"
+      },
+      "tags": [
+        "咨询",
+        "多问题"
+      ]
+    },
+    {
+      "conversation_id": "conv_22",
+      "basic_info": {
+        "channel": "在线",
+        "agent": "小张",
+        "turn_count": 5,
+        "user_turn_count": 3,
+        "agent_turn_count": 2
+      },
+      "issues": [
+        {
+          "summary": "快递放错位置 — 快递到了但是放错快递柜了 我取不出来啊",
+          "category": "物流配送",
+          "subcategory": "配送错误",
+          "is_resolved": true,
+          "resolution_detail": "了解，这种情况我帮您联系快递公司重新派送到您附近的快递柜或者送货上门，预计需要1-2天。您看可以吗？",
+          "compensation": null
+        }
+      ],
+      "customer_sentiment": {
+        "overall": "positive",
+        "end_sentiment": "positive",
+        "has_complaint": false,
+        "is_urgent": false
+      },
+      "service_process": {
+        "is_transferred": false,
+        "is_incomplete": false,
+        "is_multi_issue": false,
+        "agent_proactivity": "medium"
+      },
+      "tags": [
+        "物流问题",
+        "物流配送"
+      ]
+    },
+    {
+      "conversation_id": "conv_23",
+      "basic_info": {
+        "channel": "电话",
+        "agent": "小李",
+        "turn_count": 4,
+        "user_turn_count": 2,
+        "agent_turn_count": 2
+      },
+      "issues": [
+        {
+          "summary": "功能建议 — 我给你们提个建议 你们能不能加个功能就是下单之前能先看看实物视频 光看图片有时候不太准",
+          "category": "建议反馈",
+          "subcategory": "产品建议",
+          "is_resolved": null,
+          "resolution_detail": "理解您的感受，色差确实是个常见问题。我已经记录了您的反馈，产品团队会评估。如果有其他建议随时告诉我们。",
+          "compensation": null
+        },
+        {
+          "summary": "产品规格咨询 — 我给你们提个建议 你们能不能加个功能就是下单之前能先看看实物视频 光看图片有时候不太准",
+          "category": "产品咨询",
+          "subcategory": "规格咨询",
+          "is_resolved": null,
+          "resolution_detail": "理解您的感受，色差确实是个常见问题。我已经记录了您的反馈，产品团队会评估。如果有其他建议随时告诉我们。",
+          "compensation": null
+        }
+      ],
+      "customer_sentiment": {
+        "overall": "negative",
+        "end_sentiment": "neutral",
+        "has_complaint": false,
+        "is_urgent": false
+      },
+      "service_process": {
+        "is_transferred": false,
+        "is_incomplete": false,
+        "is_multi_issue": true,
+        "agent_proactivity": "high"
+      },
+      "tags": [
+        "建议",
+        "咨询",
+        "多问题",
+        "安抚用户"
+      ]
+    },
+    {
+      "conversation_id": "conv_24",
+      "basic_info": {
+        "channel": "在线",
+        "agent": "小王",
+        "turn_count": 4,
+        "user_turn_count": 2,
+        "agent_turn_count": 2
+      },
+      "issues": [
+        {
+          "summary": "产品规格咨询 — 我刚才问的问题你们怎么不回了",
+          "category": "产品咨询",
+          "subcategory": "规格咨询",
+          "is_resolved": null,
+          "resolution_detail": "查了一下，这款蓝牙耳机目前有黑色和白色两个颜色可选，库存都充足。您要下单黑色的吗？",
+          "compensation": null
+        }
+      ],
+      "customer_sentiment": {
+        "overall": "neutral",
+        "end_sentiment": "neutral",
+        "has_complaint": false,
+        "is_urgent": false
+      },
+      "service_process": {
+        "is_transferred": false,
+        "is_incomplete": false,
+        "is_multi_issue": false,
+        "agent_proactivity": "high"
+      },
+      "tags": [
+        "咨询"
+      ]
+    },
+    {
+      "conversation_id": "conv_25",
+      "basic_info": {
+        "channel": "在线",
+        "agent": "小张",
+        "turn_count": 4,
+        "user_turn_count": 2,
+        "agent_turn_count": 2
+      },
+      "issues": [
+        {
+          "summary": "用户等待过久后放弃咨询",
+          "category": "其他",
+          "subcategory": "未解决问题",
+          "is_resolved": false,
+          "resolution_detail": "用户因等待时间过长未提出具体问题即离开",
+          "compensation": null
+        }
+      ],
+      "customer_sentiment": {
+        "overall": "neutral",
+        "end_sentiment": "negative",
+        "has_complaint": false,
+        "is_urgent": true
+      },
+      "service_process": {
+        "is_transferred": false,
+        "is_incomplete": true,
+        "is_multi_issue": false,
+        "agent_proactivity": "high"
+      },
+      "tags": [
+        "催单",
+        "未完成"
+      ]
+    }
+  ]
+}

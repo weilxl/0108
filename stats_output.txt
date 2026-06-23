@@ -1,0 +1,19 @@
+Total conversations: 25
+
+Issues by category:
+  售后服务: 8
+  产品咨询: 7
+  商品质量: 5
+  物流配送: 4
+  其他: 2
+  建议反馈: 2
+  优惠活动: 1
+  账户安全: 1
+
+Agent workload:
+  小王: 9 conversations
+  小李: 8 conversations
+  小张: 8 conversations
+
+Resolved: 12/25
+  Resolution rate: 48%

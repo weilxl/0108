@@ -1,0 +1,179 @@
+=== conv_01 ===
+  渠道=在线 客服=小王 轮次=5
+  问题1: 售后服务>退款处理 | 解决=True | 补偿=False
+  问题2: 商品质量>功能故障 | 解决=True | 补偿=False
+  情绪: overall=positive end=positive 投诉=False 紧急=False
+  服务: 转接=False 未完成=False 多问题=True 主动=high
+  标签: 退款 退货 质量问题 换货 多问题
+
+=== conv_02 ===
+  渠道=在线 客服=小李 轮次=5
+  问题1: 物流配送>未收到货 | 解决=None | 补偿=False
+  情绪: overall=neutral end=neutral 投诉=False 紧急=False
+  服务: 转接=False 未完成=False 多问题=True 主动=medium
+  标签: 物流问题 物流配送 多问题
+
+=== conv_03 ===
+  渠道=在线 客服=小王 轮次=4
+  问题1: 优惠活动>优惠券使用 | 解决=None | 补偿=True
+  情绪: overall=neutral end=positive 投诉=False 紧急=False
+  服务: 转接=False 未完成=False 多问题=False 主动=medium
+  标签: 优惠券
+
+=== conv_04 ===
+  渠道=电话 客服=小张 轮次=6
+  问题1: 账户安全>异地登录 | 解决=True | 补偿=False
+  情绪: overall=positive end=positive 投诉=False 紧急=True
+  服务: 转接=False 未完成=False 多问题=True 主动=high
+  标签: 账号安全 催单 多问题
+
+=== conv_05 ===
+  渠道=在线 客服=小李 轮次=5
+  问题1: 商品质量>外观破损 | 解决=True | 补偿=True
+  情绪: overall=very_negative end=positive 投诉=True 紧急=True
+  服务: 转接=False 未完成=False 多问题=True 主动=high
+  标签: 质量问题 退货 补发 投诉 催单 多问题 安抚用户
+
+=== conv_06 ===
+  渠道=在线 客服=小王 轮次=4
+  问题1: 物流配送>其他物流问题 | 解决=None | 补偿=False
+  问题2: 售后服务>退货换货 | 解决=None | 补偿=False
+  情绪: overall=neutral end=neutral 投诉=False 紧急=False
+  服务: 转接=False 未完成=False 多问题=True 主动=high
+  标签: 物流问题 物流配送 退货 多问题
+
+=== conv_07 ===
+  渠道=在线 客服=小张 轮次=4
+  问题1: 产品咨询>其他产品咨询 | 解决=True | 补偿=False
+  情绪: overall=neutral end=neutral 投诉=False 紧急=False
+  服务: 转接=False 未完成=False 多问题=False 主动=high
+  标签: 咨询
+
+=== conv_08 ===
+  渠道=在线 客服=小李 轮次=3
+  问题1: 产品咨询>使用咨询 | 解决=True | 补偿=False
+  情绪: overall=positive end=positive 投诉=False 紧急=False
+  服务: 转接=False 未完成=False 多问题=False 主动=low
+  标签: 咨询
+
+=== conv_09 ===
+  渠道=电话 客服=小王 轮次=6
+  问题1: 售后服务>退款处理 | 解决=None | 补偿=False
+  问题2: 商品质量>外观破损 | 解决=None | 补偿=False
+  情绪: overall=very_negative end=neutral 投诉=True 紧急=False
+  服务: 转接=False 未完成=False 多问题=True 主动=high
+  标签: 运费纠纷 退货 质量问题 退款 投诉 多问题 安抚用户
+
+=== conv_10 ===
+  渠道=在线 客服=小张 轮次=4
+  问题1: 其他>无明确诉求 | 解决=False | 补偿=False
+  情绪: overall=neutral end=neutral 投诉=False 紧急=False
+  服务: 转接=False 未完成=True 多问题=False 主动=medium
+  标签: 未完成
+
+=== conv_11 ===
+  渠道=在线 客服=小李 轮次=6
+  问题1: 售后服务>退款处理 | 解决=True | 补偿=False
+  情绪: overall=positive end=positive 投诉=False 紧急=False
+  服务: 转接=False 未完成=False 多问题=False 主动=high
+  标签: 退款 退货
+
+=== conv_12 ===
+  渠道=在线 客服=小王 轮次=5
+  问题1: 产品咨询>商品推荐 | 解决=None | 补偿=False
+  情绪: overall=neutral end=negative 投诉=False 紧急=False
+  服务: 转接=False 未完成=True 多问题=False 主动=low
+  标签: 咨询 未完成
+
+=== conv_13 ===
+  渠道=电话 客服=小张 轮次=8
+  问题1: 商品质量>功能故障 | 解决=None | 补偿=False
+  情绪: overall=negative end=positive 投诉=False 紧急=False
+  服务: 转接=False 未完成=False 多问题=True 主动=high
+  标签: 质量问题 退款 退货 多问题 安抚用户
+
+=== conv_14 ===
+  渠道=在线 客服=小李 轮次=6
+  问题1: 物流配送>地址修改 | 解决=True | 补偿=False
+  情绪: overall=neutral end=neutral 投诉=False 紧急=False
+  服务: 转接=False 未完成=False 多问题=False 主动=high
+  标签: 物流问题 物流改址
+
+=== conv_15 ===
+  渠道=在线 客服=小王 轮次=6
+  问题1: 建议反馈>流程反馈 | 解决=True | 补偿=False
+  问题2: 售后服务>退货换货 | 解决=True | 补偿=False
+  情绪: overall=negative end=neutral 投诉=False 紧急=True
+  服务: 转接=False 未完成=False 多问题=True 主动=high
+  标签: 建议 退货 催单 多问题 安抚用户
+
+=== conv_16 ===
+  渠道=在线 客服=小张 轮次=4
+  问题1: 售后服务>退款处理 | 解决=True | 补偿=False
+  情绪: overall=negative end=neutral 投诉=False 紧急=True
+  服务: 转接=True 未完成=False 多问题=False 主动=high
+  标签: 退款 退货 催单 转人工 安抚用户
+
+=== conv_17 ===
+  渠道=电话 客服=小李 轮次=6
+  问题1: 产品咨询>其他产品咨询 | 解决=None | 补偿=False
+  情绪: overall=neutral end=positive 投诉=False 紧急=True
+  服务: 转接=False 未完成=False 多问题=False 主动=medium
+  标签: 咨询 催单
+
+=== conv_18 ===
+  渠道=在线 客服=小王 轮次=7
+  问题1: 售后服务>退货换货 | 解决=None | 补偿=False
+  情绪: overall=neutral end=neutral 投诉=False 紧急=False
+  服务: 转接=False 未完成=False 多问题=False 主动=medium
+  标签: 运费纠纷 换货
+
+=== conv_19 ===
+  渠道=在线 客服=小张 轮次=5
+  问题1: 售后服务>退款处理 | 解决=True | 补偿=False
+  情绪: overall=positive end=positive 投诉=False 紧急=False
+  服务: 转接=False 未完成=False 多问题=False 主动=medium
+  标签: 取消订单 退货
+
+=== conv_20 ===
+  渠道=电话 客服=小李 轮次=6
+  问题1: 商品质量>外观破损 | 解决=True | 补偿=True
+  情绪: overall=very_negative end=positive 投诉=False 紧急=True
+  服务: 转接=False 未完成=False 多问题=True 主动=high
+  标签: 质量问题 退货 退款 催单 多问题 安抚用户
+
+=== conv_21 ===
+  渠道=在线 客服=小王 轮次=6
+  问题1: 产品咨询>商品推荐 | 解决=None | 补偿=False
+  情绪: overall=neutral end=neutral 投诉=False 紧急=False
+  服务: 转接=False 未完成=False 多问题=True 主动=high
+  标签: 咨询 多问题
+
+=== conv_22 ===
+  渠道=在线 客服=小张 轮次=5
+  问题1: 物流配送>配送错误 | 解决=True | 补偿=False
+  情绪: overall=positive end=positive 投诉=False 紧急=False
+  服务: 转接=False 未完成=False 多问题=False 主动=medium
+  标签: 物流问题 物流配送
+
+=== conv_23 ===
+  渠道=电话 客服=小李 轮次=4
+  问题1: 产品咨询>规格咨询 | 解决=None | 补偿=False
+  问题2: 建议反馈>产品建议 | 解决=None | 补偿=False
+  情绪: overall=negative end=neutral 投诉=False 紧急=False
+  服务: 转接=False 未完成=False 多问题=True 主动=high
+  标签: 咨询 建议 多问题 安抚用户
+
+=== conv_24 ===
+  渠道=在线 客服=小王 轮次=4
+  问题1: 产品咨询>规格咨询 | 解决=None | 补偿=False
+  情绪: overall=neutral end=neutral 投诉=False 紧急=False
+  服务: 转接=False 未完成=False 多问题=False 主动=high
+  标签: 咨询
+
+=== conv_25 ===
+  渠道=在线 客服=小张 轮次=4
+  问题1: 其他>未解决问题 | 解决=False | 补偿=False
+  情绪: overall=neutral end=negative 投诉=False 紧急=True
+  服务: 转接=False 未完成=True 多问题=False 主动=high
+  标签: 催单 未完成
